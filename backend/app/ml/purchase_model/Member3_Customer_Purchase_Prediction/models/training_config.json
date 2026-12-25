@@ -1,0 +1,13 @@
+{
+  "features": [
+    "Recency",
+    "Frequency",
+    "Monetary",
+    "AvgOrderValue",
+    "TotalQuantity",
+    "ProductDiversity"
+  ],
+  "model_type": "mlp",
+  "threshold": 0.5705180764198303,
+  "artifact": "Member3_Customer_Purchase_Prediction/models/customer_purchase_mlp.pt"
+}
